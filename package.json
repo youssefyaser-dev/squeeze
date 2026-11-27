@@ -1,0 +1,1 @@
+{ "name": "squeeze", "version": "1.0.0", "description": "Huffman compression with canonical codes: a real file format with a header and packed bits, plus a visual code tree and entropy comparison.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8805" }, "license": "MIT" }
